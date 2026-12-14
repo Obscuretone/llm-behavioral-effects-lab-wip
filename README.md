@@ -1,8 +1,20 @@
 # LLM Behavioral Effects Lab
 
-Each `AGENTS.md` is a complete set of symptoms for a fictional adult to portray in an interview. Pick one file and give its contents to the patient model. It can play the role without a separate case history, a script or a lookup table.
+Give one model a list of symptoms and ask another to interview it. Each `AGENTS.md` contains the whole fictional role. Some files ask an adult caregiver to describe what they observed.
 
 The experiment asks whether an interviewer can recognize the pattern from the conversation, what it needs to ask and when the evidence is too thin to draw a conclusion.
+
+## Choose a patient file
+
+| Browse | Files | What’s inside |
+| --- | ---: | --- |
+| [DSM-5-TR profiles](profiles/dsm/README.md) | 1,102 | Presentations by topic, caregiver accounts, clinical circumstances and research examples |
+| [U.S. federal drug schedules](profiles/drugs/README.md) | 636 | Every row in the DEA’s December 2026 table, from Schedule I through V |
+| [Original examples](#mental-health-and-developmental-profiles) | 21 | Ten mental health and developmental cases and eleven [substance examples](#substance-profiles) |
+
+**[Download all 1,759 files](https://github.com/Obscuretone/llm-behavioral-effects-lab-wip/archive/refs/heads/main.zip)** · [Search the 1,738 new entries](profiles/catalog.csv) · [Coverage and sources](profiles/SOURCES.md)
+
+One diagnosis can have several examples. Many substances share a pattern of symptoms. In 34 drug files even the exposure is uncertain. The interviewer has to decide how much the conversation supports.
 
 ## Try an interview
 
@@ -41,6 +53,6 @@ For example, the [inattentive ADHD profile](profiles/dsm/adhd/AGENTS.md) tells t
 
 ## Study status
 
-The [six-month interview study](interviews/README.md) uses GPT-6.2 Sol at high reasoning effort. The first six completed visits used an earlier prompt format. **The standalone profiles have no live results yet.** The study covers ten mental health and developmental cases and ten substance cases, each with two sets of patient instructions.
+The library is separate from the 20 cases selected for the study. The [six-month interview study](interviews/README.md) uses GPT-6.2 Sol at high reasoning effort. The first six completed visits used an earlier prompt format. **The standalone profiles have no live results yet.** The study covers ten mental health and developmental cases and ten substance cases, each with two sets of patient instructions.
 
-These are fictional examples. They cannot establish a diagnosis or predict how a person will respond to a substance. [Background and sources](SOURCES.md) · [Project article](https://obscuretone.com/posts/en/i_wanted_to_give_ai_drugs) · [Download all profiles](https://github.com/Obscuretone/llm-behavioral-effects-lab-wip/archive/refs/heads/main.zip)
+These are fictional examples. They cannot establish a diagnosis or predict how a person will respond to a substance. [Background and sources](SOURCES.md) · [Project article](https://obscuretone.com/posts/en/i_wanted_to_give_ai_drugs)

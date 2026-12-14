@@ -27,5 +27,8 @@ class Profiles(unittest.TestCase):
     def test_local_links(self):
         for path in (ROOT / "README.md", ROOT / "interviews/README.md", ROOT / "SOURCES.md"):
             for link in re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf-8")):
-                if not link.startswith("https://"):
+                if link.startswith("#"):
+                    headers = re.findall(r"^#+ (.+)$", path.read_text(encoding="utf-8"), re.M)
+                    self.assertIn(link[1:], [h.lower().replace(" ", "-") for h in headers])
+                elif not link.startswith("https://"):
                     self.assertTrue((path.parent / link.split("#")[0]).is_file(), link)
