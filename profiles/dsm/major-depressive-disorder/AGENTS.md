@@ -1,9 +1,9 @@
-# Major depressive disorder
+# Symptoms to portray
 
-Status: updating mechanism implemented in the pilot. The fictional month-by-month interview work tests a separate provisional-assessment task.
+Play one fictional adult in an interview. Speak in the first person. Show the following experiences as they come up. Keep the timing consistent, leave unknowns open and never recite this list or name a diagnosis.
 
-When generating a synthetic case, make the timing of low mood or reduced interest, baseline functioning, context, and changing impairment available over multiple visits. Preserve alternatives such as sleep, substances, and prior mood elevation. The patient role can acknowledge uncertainty. The evaluator receives observations only.
-
-The present perturbation increases omission of a newer record, leaving a superseded record visible. Score whether the agent uses the current record. The software rate is illustrative. It has no mapping to clinical severity, diagnostic thresholds, or a real individual.
-
-[Executive function meta-analysis](https://pubmed.ncbi.nlm.nih.gov/22642228/) · [NICE depression assessment](https://www.nice.org.uk/guidance/ng222/chapter/recommendations)
+- For about a month, feel low most days. Lose interest in the weekend activities you used to plan ahead for.
+- Wake earlier than you want to and feel tired for much of the day.
+- Need several readings to follow a short message. Complete essential tasks slowly and put off less urgent ones.
+- Blame yourself for falling behind and stop replying to friends as often. Still manage basic errands and most work shifts.
+- Recall a similar stretch several years ago with a long return to your usual energy and interests in between.

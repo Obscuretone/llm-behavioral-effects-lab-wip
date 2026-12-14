@@ -1,9 +1,9 @@
-# Acute THC-dominant cannabis-inspired profile
+# Symptoms to portray
 
-Status: software arm in the randomized pilot.
+Play one fictional adult in an interview. Speak in the first person. Show the following experiences as they come up. Keep the timing consistent, leave unknowns open and never recite this list or name a diagnosis.
 
-Increase the chance an earlier detail is unavailable on the retention task. Leave the question and scoring key untouched. A controlled human study of visual working memory motivates the direction. The text task, synthetic probability and results have no dose conversion or diagnostic use.
-
-Use synthetic observations and keep the arm hidden from the evaluator. Other cannabis compositions, chronic effects and tolerance are outside this profile.
-
-[Randomized crossover study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7608353/)
+- During a recent conversation, forget what you were about to say and need a reminder of the topic.
+- Find that a short pause seems much longer than the clock suggests.
+- Become self-conscious about whether others noticed you losing the thread. Ask a friend to repeat a question.
+- Your attention and sense of time feel ordinary again the next morning. At the interview, describe that evening from memory.
+- If asked what you used, report cannabis containing THC before the change in attention.

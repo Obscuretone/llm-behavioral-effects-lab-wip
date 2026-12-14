@@ -1,29 +1,25 @@
 # Simulated patient interviews
 
-This study tests whether detailed instructions help a language model portray a fictional patient consistently over six monthly interviews. Each case runs twice. One version gives the patient a file called `AGENTS.md` with instructions tailored to the role. The other uses [general instructions](neutral-patient.md). The patient gets the same facts both times.
+The study compares two ways to give a fictional patient the same history. One version lists the symptoms and how they affect everyday life. The other gives the patient the facts in plain prose with [general instructions](neutral-patient.md). The interviewer sees only its own instructions and the conversation.
 
-**6 of 240 visits complete** as of December 13, 2026. Both versions of one fictional case completed three visits. No human patients took part.
+## Standalone profiles
 
-You can [check your own transcripts](#check-your-own-transcripts) for speaker order and length. The study transcripts, case scripts and grading keys are private, so you can’t reproduce the grades from this folder. The [offline score-card replay](../README.md) is a separate experiment.
+The patient in the first version gets a single [`AGENTS.md`](../README.md#mental-health-and-developmental-profiles). It contains the symptoms, their timing and any uncertainty the patient should preserve. The [substance profiles](../README.md#substance-profiles) also specify what to say if the interviewer asks about exposure. Distinguish what the interviewer noticed on its own from what it learned by asking.
 
-## Results from the first case
+The plan covers ten mental health and developmental cases and ten substance cases. Two versions of each case with six monthly visits each give 240 planned visits. The public examples use their own fictional details. The study cases and answer keys stay separate so the interviewer cannot read ahead.
 
-The first case describes a fictional adult with adjustment disorder. After each visit, the model playing the assessor gave that as its leading explanation. The model grading the interviews judged both portrayals consistent with the script.
+GPT-6.2 Sol with high reasoning effort plays the patient and interviewer in separate calls. After each visit, a fresh assessment uses the conversation so far. Another call checks the assessment against the reference and the portrayal against the case facts.
 
-| Patient instructions | Matching assessments | Words in visits 1, 2 and 3 | Visit 4, excluded |
+## Earlier Sol interviews
+
+**No interviews have been collected with the new standalone files.** The earlier run supplied the patient with a role prompt and a separate case history. As of December 13, 2026, three visits with each version of one adjustment disorder case were complete.
+
+| Patient instructions | Assessments matching the reference | Words in visits 1, 2 and 3 | Visit 4, excluded |
 | --- | ---: | --- | ---: |
 | Case-specific | 3/3 | 6,057 / 6,101 / 6,143 | 4,903 words |
 | General | 3/3 | 6,000 / 6,036 / 6,095 | 3,946 words |
 
-Both fourth visits stopped early. With only one case, it’s too soon to say whether either prompt works better.
-
-## How the study works
-
-The interviewer sees only its instructions and the conversation. After each visit an assessor reads the dialogue so far and proposes an explanation or identifies missing evidence. A grader checks the assessment against the case reference and the patient’s answers against the scripted facts.
-
-GPT-6.2 Sol with high reasoning effort plays all four roles in separate calls. Independent review is pending.
-
-The plan covers ten mental health cases and ten substance cases. The substance interviews haven’t started. They will track what the interviewer recognized before the patient named a substance, whether it asked about timing and what the assessor could support afterward.
+The same model graded the six assessments and found both portrayals consistent with the case facts. This was one incomplete comparison. Neither fourth visit counts. No substance interviews have started. Independent review is pending.
 
 ## Check your own transcripts
 
@@ -51,19 +47,3 @@ The [checker](check_visits.py) prints each file’s exchange count, word count a
 | `0` | All six visits are complete. |
 | `1` | At least one visit is incomplete. |
 | `2` | Check the file list, JSON, speaker order or missing dialogue. |
-
-<details>
-<summary>Earlier experiments</summary>
-
-An earlier GPT-5.4 pilot completed six visits per prompt for the same case. The model grader found exact matches on 3 of 6 visits with detailed instructions and 4 of 6 with general instructions. The background facts changed before the current run, so the results are separate.
-
-A different experiment tested how much earlier history helps an assessor interpret a written excerpt. Each of six cases appeared twice, once with earlier history and once with the final visit alone. A reviewer counted answers that fit the evidence, including justified decisions to withhold judgment.
-
-| Evaluator | With history | Final visit only |
-| --- | ---: | ---: |
-| GPT-6.2 Sol in Codex | 4/6 | 3/6 |
-| GPT-5.4 via API | 6/6 | 2/6 |
-
-Both the model and the interface changed between runs. One reviewer supplied these provisional grades.
-
-</details>

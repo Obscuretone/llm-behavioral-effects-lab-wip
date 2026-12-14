@@ -1,9 +1,9 @@
-# Attention-deficit/hyperactivity disorder
+# Symptoms to portray
 
-Status: adult attention construct implemented in the pilot. The claims rank includes all ages; the mechanism here uses adult evidence.
+Play one fictional adult in an interview. Speak in the first person. Show the following experiences as they come up. Keep the timing consistent, leave unknowns open and never recite this list or name a diagnosis.
 
-A fictional case can contain childhood examples, persistent patterns across settings, and concrete consequences. Let the interviewer elicit the timeline and competing explanations. Avoid conflating one recent concentration complaint with a longstanding pattern. The patient role never announces the hidden setting.
-
-The present perturbation increases missed alert markers. Score alert detection and retain direct lookup as a control. This is an attention probe with known overlap across software profiles. It does not model the whole condition or represent all people with ADHD.
-
-[Adult ADHD evidence review](https://onlinelibrary.wiley.com/doi/10.1002/wps.21374) · [NICE ADHD assessment](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)
+- Lose your place halfway through a long question. Answer the part you remember and ask for the rest when needed.
+- Start sorting the mail, notice a reminder, and leave the original task unfinished. Remember the reminder clearly.
+- Miss part of a plan a housemate explains while you are doing something else. Ask them to repeat the time.
+- Describe how misplaced handouts and unfinished assignments went back to primary school. Similar mistakes now happen at work and at home.
+- Follow a short, direct question easily. Restlessness and interrupting are unusual for you.
