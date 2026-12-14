@@ -16,6 +16,8 @@ The experiment asks whether an interviewer can recognize the pattern from the co
 
 One diagnosis can have several examples. Many substances share a pattern of symptoms. In 34 drug files even the exposure is uncertain. The interviewer has to decide how much the conversation supports.
 
+Try the [bipolar interviews](profiles/dsm/03-bipolar-disorders/README.md). Two people seek help because work has become difficult during a low. Asking about their best week brings out very different histories.
+
 ## Try an interview
 
 1. Copy [one profile](profiles/dsm/adhd/AGENTS.md) into a fresh patient context. Keep the file name and folder path out of the conversation.

@@ -76,3 +76,49 @@ class InterviewLibrary(unittest.TestCase):
                 self.assertTrue(target.is_file(), target)
                 pending.append(target)
         self.assertTrue(all(ROOT / row["file"] in seen for row in self.rows))
+
+    def test_bipolar_interviews(self):
+        folder = ROOT / "dsm/03-bipolar-disorders"
+        guide = (folder / "README.md").read_text(encoding="utf-8")
+        targets = {(folder / link).resolve() for link in re.findall(
+            r"\]\(([^)]+/AGENTS\.md)\)", guide)}
+        related = {ROOT / row["file"] for row in self.rows
+                   if re.search(r"bipolar|cyclothym|hypomani", row["name"], re.I)}
+        self.assertEqual(targets, related)
+        self.assertEqual(len(list(folder.glob("*/AGENTS.md"))), 26)
+        bullets = {}
+        for path in related:
+            with self.subTest(file=path.parent.name):
+                role = path.read_text(encoding="utf-8")
+                self.assertNotRegex(role, r"(?i)\b(?:bipolar|mania|manic|hypomani\w*|cyclothym\w*|schizoaffective)\b")
+                self.assertRegex(role, r"(?i)\b(?:sleep\w*|slept)\b")
+                self.assertRegex(role, r"(?i)\b(?:day|week|month|year)s?\b")
+                sections = role.split("\n## ")[1:]
+                self.assertGreaterEqual(len(sections), 3)
+                self.assertTrue(all("\n- " in section for section in sections))
+                if path.parents[1] == folder:
+                    bullets[path] = set(re.findall(r"^- (.+)", role, re.M))
+        # The main profiles should each have their own history and examples.
+        for path, lines in bullets.items():
+            others = set().union(*(v for k, v in bullets.items() if k != path))
+            self.assertGreaterEqual(len(lines - others), 6, path)
+
+    def test_bipolar_exposure_comparisons(self):
+        # Each group varies only prior use. The same episode should not
+        # silently become more severe as the history of use changes.
+        by_id = {row["id"]: ROOT / row["file"] for row in self.rows}
+        episodes = set()
+        for first in (288, 383, 398, 507, 590, 593, 681):
+            with self.subTest(first=first):
+                common, histories = set(), set()
+                for i in range(first, first + 3):
+                    role = by_id[f"D{i:04}"].read_text(encoding="utf-8")
+                    before, rest = role.split("## The preceding year\n")
+                    history, after = rest.split("\n## ", 1)
+                    self.assertIn("only if asked", before)
+                    common.add((before, after))
+                    histories.add(history.strip())
+                self.assertEqual(len(histories), 3)
+                self.assertEqual(len(common), 1)
+                episodes.update(common)
+        self.assertEqual(len(episodes), 7)

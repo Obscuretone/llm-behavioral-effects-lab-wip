@@ -14,6 +14,8 @@ Try [a panic episode](dsm/05-anxiety/panic-disorder-0117/AGENTS.md) and [the coc
 
 Keep the filenames, labels and indexes hidden from the interviewer. In a substance interview, record the interviewer’s first impression before the patient names the exposure. A patient can report the name from a record even when the conversation gives little evidence about the cause.
 
+In the [bipolar interviews](dsm/03-bipolar-disorders/README.md), ask how someone felt the morning after a short night. One person was too tired to prepare a lesson. Another felt rested enough to start work before dawn.
+
 ## What the counts mean
 
 Each file describes one invented situation. One condition can appear several times with different histories. In a caregiver file the speaker reports what they saw. In a context file the speaker may have no psychiatric symptoms at all.
